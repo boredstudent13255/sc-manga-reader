@@ -3,7 +3,7 @@
   <series-display-name>New Princess Knight</series-display-name>
   <series-original-name>新約・リボンの騎士</series-original-name>
   <series-overview>In the kingdom of Silverland, only a man can inherit the throne. To honor the late king's dying wish that his kingdom be passed on to his child, his daughter, Sapphire, has been raised as the prince since birth. Sapphire's true gender remains secret to all, but the kingdom's Prime Minister suspects the truth. He hires an assassin, Willema, to unveil Sapphire's secret or otherwise eliminate her as an heir to the throne. But complications arise when Willema begins to take a liking to Sapphire...!</series-overview>
-  <chapter-count>5</chapter-count>
+  <chapter-count>6</chapter-count>
   <order>beforebegin</order>
   <chapters>
     <ent-1>ribbon18/Chapt01/</ent-1>
@@ -11,18 +11,21 @@
     <ent-3>ribbon18/Chapt03/</ent-3>
     <ent-4>ribbon18/Chapt04/</ent-4>
     <ent-5>ribbon18/Chapt05/</ent-5>
-    <ent-6>ribbon18/Chapt06/</ent-6>
-    <ent-7>ribbon18/Chapt06.5/</ent-7>
-    <ent-8>ribbon18/Chapt07/</ent-8>
-    <ent-9>ribbon18/Chapt08/</ent-9>
-    <ent-10>ribbon18/Chapt09/</ent-10>
-    <ent-11>ribbon18/Chapt10/</ent-11>
-    <ent-12>ribbon18/Chapt11/</ent-12>
-    <ent-13>ribbon18/Chapt12/</ent-13>
-    <ent-14>ribbon18/Chapt13/</ent-14>
-    <ent-15>ribbon18/Chapt14/</ent-15>
-    <ent-16>ribbon18/Chapt15/</ent-16>
-    <ent-17>ribbon18/Chapt16/</ent-17>
-    <ent-18>ribbon18/Chapt16.5/</ent-18>
+    <ent-6>ribbon18/Chapt05.9/</ent-6> <comment-1>Volume 1 covers</comment-1>
+    <ent-7>ribbon18/Chapt06/</ent-7>
+    <ent-8>ribbon18/Chapt06.5/</ent-8> <comment-2>TezuComi bonus chapter</comment-2>
+    <ent-9>ribbon18/Chapt07/</ent-9>
+    <ent-10>ribbon18/Chapt08/</ent-10>
+    <ent-11>ribbon18/Chapt09/</ent-11>
+    <ent-12>ribbon18/Chapt10/</ent-12>
+    <ent-13>ribbon18/Chapt11/</ent-13>
+    <ent-14>ribbon18/Chapt11.9/</ent-14> <comment-3>Volume 2 covers</comment-3>
+    <ent-15>ribbon18/Chapt12/</ent-15>
+    <ent-16>ribbon18/Chapt13/</ent-16>
+    <ent-17>ribbon18/Chapt14/</ent-17>
+    <ent-18>ribbon18/Chapt15/</ent-18>
+    <ent-19>ribbon18/Chapt16/</ent-19>
+    <ent-20>ribbon18/Chapt16.5/</ent-20> <comment-4>TezuComi bonus chapter</comment-4>
+    <ent-21>ribbon18/Chapt16.9/</ent-21> <comment-5>Volume 3 covers</comment-5>
   </chapters>
 </series>
